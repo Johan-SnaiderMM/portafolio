@@ -14,7 +14,7 @@ describe("base de conocimiento", () => {
     for (const name of ["Mesa de ayuda TI", "Red neuronal desde cero", "Clasificador de hojas de banano", "Orígenes", "Comanda"]) {
       expect(knowledge).toContain(name);
     }
-    expect(knowledge).toContain("294");
+    expect(knowledge).toContain("312");
     expect(knowledge).toMatch(/98,5\s%/);
     expect(knowledge).toContain("Bangladesh");
   });

@@ -39,7 +39,7 @@ export const en = {
   },
   hero: {
     status: "Systems Engineer · Apartadó, Urabá, Colombia",
-    lead: "Full-stack web development and applied AI. I wrote a neural network from scratch (98.1% on MNIST), trained a banana-leaf disease classifier (98.5%) and built a help desk with 294 automated tests.",
+    lead: "Full-stack web development and applied AI. I wrote a neural network from scratch (98.1% on MNIST), trained a banana-leaf disease classifier (98.5%) and built a help desk with 312 automated tests.",
     availability:
       "Looking for my first junior developer job. Open to freelance apps for small businesses.",
     ctaProjects: "See projects",
@@ -67,14 +67,14 @@ export const en = {
         name: "IT help desk",
         summary:
           "Support ticket system, like a modern osTicket: three roles, validated states, assignment, internal comments and an SLA metrics dashboard.",
-        metricValue: "294",
-        metricLabel: "automated tests, 108 of them against a real PostgreSQL",
+        metricValue: "312",
+        metricLabel: "automated tests, 114 of them against a real PostgreSQL",
         lead: "A support ticket system, like a modern osTicket, that I built to learn and practice Angular and NestJS: a NestJS 12 API with Prisma and PostgreSQL, and an Angular 22 web app with Material.",
         highlights: [
           "Three roles (requester, agent and administrator) and validated states: open, in progress, on hold, resolved and closed, with a note and an owner required where it matters.",
           "Assignment, internal comments, a history for every ticket and an SLA metrics dashboard: compliance, resolution times, overdue tickets and workload per agent.",
           "If two agents change the same ticket at once, only one wins. The API decides what each role can do and the web app only shows that.",
-          "294 automated tests: 64 unit and 108 integration tests against a real PostgreSQL in the API, and 122 in the web app. Continuous integration with GitHub Actions, deployed on Vercel with the database on Neon, JWT and argon2 password hashing.",
+          "312 automated tests: 72 unit and 114 integration tests against a real PostgreSQL in the API, and 126 in the web app. Continuous integration with GitHub Actions, deployed on Vercel with the database on Neon, JWT and argon2 password hashing.",
         ],
         limits:
           "It's a portfolio project: the demo uses fictitious data, dashboard figures included, and has one-click demo accounts. The free API can take up to a minute to wake up the first time.",

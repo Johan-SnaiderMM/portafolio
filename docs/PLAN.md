@@ -36,7 +36,7 @@ Un monitor de fósforo ámbar de los de antes, y también el amarillo del banano
 | **Extras** | Español e inglés, descarga de CV (decidir en la fase 6 si el PDF va público, porque trae teléfono y correo) y enlace «Versión rápida» sin animaciones. |
 
 ## Datos reales que se usan (de `Johan-SnaiderMM/README.md`)
-1. **Mesa de ayuda TI** · Angular · NestJS · Prisma · PostgreSQL · **294 pruebas** automáticas (108 de integración contra PostgreSQL real), CI, Vercel + Neon · demo con datos ficticios https://mesa-ayuda-ti-sandy.vercel.app · código https://github.com/Johan-SnaiderMM/mesa-ayuda-ti
+1. **Mesa de ayuda TI** · Angular · NestJS · Prisma · PostgreSQL · **312 pruebas** automáticas (114 de integración contra PostgreSQL real), CI, Vercel + Neon · demo con datos ficticios https://mesa-ayuda-ti-sandy.vercel.app · código https://github.com/Johan-SnaiderMM/mesa-ayuda-ti
 2. **Red neuronal desde cero** · NumPy, sin PyTorch ni TensorFlow · **98,1 %** en las 10 000 imágenes de prueba de MNIST · https://red-neuronal-desde-cero.vercel.app · https://github.com/Johan-SnaiderMM/red-neuronal-desde-cero
 3. **Clasificador de hojas de banano** · MobileNetV2 → ONNX en el navegador · **98,5 %** en 134 fotos de prueba (fotos de Bangladesh; sin validar aún con hojas de Urabá) · https://clasificador-hojas-banano.vercel.app · https://github.com/Johan-SnaiderMM/clasificador-hojas-banano
 4. **Orígenes** · memoria histórica de Urabá: escenas 360°, realidad aumentada y «Aruma», una avatar con IA (Llama 3.3 vía Groq) · React · Express · Three.js · https://www.aruma-origenes.com/login · https://github.com/Johan-SnaiderMM/origenes

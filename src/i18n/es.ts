@@ -39,7 +39,7 @@ export const es = {
   },
   hero: {
     status: "Ingeniero de Sistemas · Apartadó, Urabá",
-    lead: "Desarrollo web full stack e IA aplicada. Escribí una red neuronal desde cero (98,1 % en MNIST), entrené un clasificador de hojas de banano (98,5 %) y construí una mesa de ayuda con 294 pruebas automáticas.",
+    lead: "Desarrollo web full stack e IA aplicada. Escribí una red neuronal desde cero (98,1 % en MNIST), entrené un clasificador de hojas de banano (98,5 %) y construí una mesa de ayuda con 312 pruebas automáticas.",
     availability:
       "Busco mi primer empleo como desarrollador junior y tomo proyectos freelance de apps para negocios pequeños.",
     ctaProjects: "Ver proyectos",
@@ -67,14 +67,14 @@ export const es = {
         name: "Mesa de ayuda TI",
         summary:
           "Sistema de tickets de soporte, como un osTicket moderno: tres roles, estados que se validan, asignación, comentarios internos y un panel de métricas de SLA.",
-        metricValue: "294",
-        metricLabel: "pruebas automáticas, 108 de ellas contra PostgreSQL real",
+        metricValue: "312",
+        metricLabel: "pruebas automáticas, 114 de ellas contra PostgreSQL real",
         lead: "Sistema de tickets de soporte, como un osTicket moderno, que armé para aprender y practicar Angular y NestJS: API en NestJS 12 con Prisma y PostgreSQL, y web en Angular 22 con Material.",
         highlights: [
           "Tres roles (solicitante, agente y administrador) y estados que se validan: abierto, en progreso, en espera, resuelto y cerrado, con nota y responsable obligatorios según el caso.",
           "Asignación, comentarios internos, historial de cada ticket y un panel de métricas de SLA: cumplimiento, tiempos de resolución, vencidos y carga por agente.",
           "Si dos agentes cambian el mismo ticket a la vez, solo gana uno. La API decide qué puede hacer cada rol y la web solo muestra eso.",
-          "294 pruebas automáticas: 64 unitarias y 108 de integración contra PostgreSQL real en la API, y 122 en la web. Integración continua con GitHub Actions, despliegue en Vercel con la base en Neon, JWT y contraseñas con argon2.",
+          "312 pruebas automáticas: 72 unitarias y 114 de integración contra PostgreSQL real en la API, y 126 en la web. Integración continua con GitHub Actions, despliegue en Vercel con la base en Neon, JWT y contraseñas con argon2.",
         ],
         limits:
           "Es un proyecto de portafolio: la demo usa datos ficticios, también las cifras del panel, y tiene cuentas de demostración de un clic. La API gratuita puede tardar hasta un minuto en despertar la primera vez.",
