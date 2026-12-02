@@ -41,7 +41,7 @@ export const es = {
     status: "Ingeniero de Sistemas · Apartadó, Urabá",
     lead: "Desarrollo web full stack e IA aplicada. Escribí una red neuronal desde cero (98,1 % en MNIST), entrené un clasificador de hojas de banano (98,5 %) y construí una mesa de ayuda con 312 pruebas automáticas.",
     availability:
-      "Busco mi primer empleo como desarrollador junior y tomo proyectos freelance de apps para negocios pequeños.",
+      "Busco mi primer empleo como desarrollador junior. Abierto a Medellín, Bogotá, Cali y trabajo remoto; inglés B2. También tomo proyectos freelance de apps para negocios pequeños.",
     ctaProjects: "Ver proyectos",
     ctaContact: "Contacto",
     networkLabel:

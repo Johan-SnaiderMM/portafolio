@@ -8,7 +8,7 @@ import { es } from "../../i18n/es";
 const PROFILE_FACTS = [
   "Johan Moreno es Ingeniero de Sistemas (Universidad Católica Luis Amigó), de Apartadó, Urabá (Antioquia, Colombia).",
   "Desde agosto de 2026 hace sus prácticas como Practicante de Sistemas y Soporte TI en COMTIC, en Apartadó.",
-  "Busca su primer empleo como desarrollador junior (full stack) y toma proyectos freelance de apps para negocios pequeños.",
+  "Busca su primer empleo como desarrollador junior (full stack) y toma proyectos freelance de apps para negocios pequeños. Está abierto a Medellín, Bogotá, Cali y trabajo remoto.",
   "Enfoque: desarrollo web full stack (Next.js, React, TypeScript, Supabase, Angular, NestJS, Node.js) e IA aplicada (modelos de lenguaje, RAG, voz, redes neuronales, visión por computador, Python).",
   "En la universidad trabajó con Scrum: tiene familiaridad con la metodología, no experiencia laboral con ella.",
   "Aprendizaje automático: lo conoce por proyectos propios (la red neuronal escrita desde cero y el clasificador de hojas de banano). No tiene experiencia laboral en aprendizaje automático.",

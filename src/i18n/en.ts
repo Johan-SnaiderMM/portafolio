@@ -41,7 +41,7 @@ export const en = {
     status: "Systems Engineer · Apartadó, Urabá, Colombia",
     lead: "Full-stack web development and applied AI. I wrote a neural network from scratch (98.1% on MNIST), trained a banana-leaf disease classifier (98.5%) and built a help desk with 312 automated tests.",
     availability:
-      "Looking for my first junior developer job. Open to freelance apps for small businesses.",
+      "Looking for my first junior developer job. Open to Medellín, Bogotá, Cali and remote work; English B2. Also open to freelance apps for small businesses.",
     ctaProjects: "See projects",
     ctaContact: "Contact",
     networkLabel:
