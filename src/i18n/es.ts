@@ -128,7 +128,7 @@ export const es = {
           "Muro comunitario (relatos, comentarios anidados, me gusta, reportes para moderar) y panel de administración protegido con JWT y registro de auditoría.",
         ],
         limits:
-          "Es una plataforma en línea con cuentas: para entrar hay que registrarse (con verificación por correo), así que el enlace del sitio lleva al inicio de sesión.",
+          "Se puede recorrer sin cuenta con el botón «Explorar sin cuenta»; publicar en el muro o hacer el recorrido en grupo pide registrarse (con verificación por correo).",
         coverAlt: "Esquema de un panorama 360° con la marca de Orígenes",
       },
       comanda: {

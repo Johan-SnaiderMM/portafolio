@@ -127,7 +127,7 @@ export const en = {
           "Community wall (stories, nested comments, likes, moderation reports) and an admin panel protected with JWT and an audit log.",
         ],
         limits:
-          "It's an online platform with accounts: you have to sign up (with email verification) to get in, so the site link leads to the login page.",
+          "You can walk through it without an account using the “Explore without an account” button; posting on the wall or joining a group tour requires signing up (with email verification).",
         coverAlt: "Diagram of a 360° panorama with the Orígenes mark",
       },
       comanda: {
