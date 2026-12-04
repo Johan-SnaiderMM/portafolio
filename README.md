@@ -37,7 +37,7 @@ Requiere Node 24 (el mismo de Vercel).
 | `SITE_INDEXABLE` | `true` permite que los buscadores indexen el sitio | vacío = `noindex` y `robots.txt` cerrado |
 | `GROQ_API_KEY` | Asistente con IA: proveedor principal (Groq, capa gratuita) | sin clave = se prueba solo Gemini |
 | `GEMINI_API_KEY` | Asistente con IA: respaldo (Google AI Studio, capa gratuita) | sin clave = se usa solo Groq |
-| `GROQ_MODEL` / `GEMINI_MODEL` | Cambiar de modelo si el proveedor retira alguno | `llama-3.3-70b-versatile` / `gemini-3.5-flash-lite` |
+| `GROQ_MODEL` / `GEMINI_MODEL` | Cambiar de modelo si el proveedor retira alguno | `openai/gpt-oss-120b` / `gemini-3.5-flash-lite` |
 | `RESEND_API_KEY` | Contacto: envío del ticket por correo (Resend, plan gratuito) | sin clave = el formulario responde «no disponible» |
 | `CONTACT_TO_EMAIL` | Contacto: correo que recibe los tickets (no se publica) | — |
 | `CONTACT_FROM` | Contacto: remitente | `Portafolio <onboarding@resend.dev>` (sin dominio propio, Resend solo entrega al correo de la cuenta) |

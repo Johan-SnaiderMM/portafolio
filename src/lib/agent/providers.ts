@@ -10,11 +10,13 @@ export interface ProviderEnv {
 }
 
 /** Modelos por defecto; se pueden cambiar con variables de entorno cuando el proveedor retire alguno. */
-export const DEFAULT_GROQ_MODEL = "llama-3.3-70b-versatile";
+export const DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b";
 export const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
 
 const TIMEOUT_MS = 15_000;
 const MAX_OUTPUT_TOKENS = 400;
+/** El modelo de Groq razona antes de contestar y ese razonamiento también gasta tokens. */
+const GROQ_MAX_COMPLETION_TOKENS = 1024;
 const TEMPERATURE = 0.3;
 
 export type FailureKind =
@@ -98,7 +100,9 @@ export async function callGroq(
       body: JSON.stringify({
         model: env.GROQ_MODEL || DEFAULT_GROQ_MODEL,
         messages: [{ role: "system", content: system }, ...messages],
-        max_tokens: MAX_OUTPUT_TOKENS,
+        max_completion_tokens: GROQ_MAX_COMPLETION_TOKENS,
+        reasoning_effort: "low",
+        include_reasoning: false,
         temperature: TEMPERATURE,
       }),
     },

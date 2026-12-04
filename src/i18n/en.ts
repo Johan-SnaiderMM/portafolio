@@ -116,13 +116,13 @@ export const en = {
       origenes: {
         name: "Orígenes",
         summary:
-          "Platform to preserve the historical memory of Urabá: 360° scenes, augmented reality and Aruma, an AI historian avatar (Llama 3.3 with per-scene context and a neural voice).",
+          "Platform to preserve the historical memory of Urabá: 360° scenes, augmented reality and Aruma, an AI historian avatar (GPT-OSS 120B with per-scene context and a neural voice).",
         metricValue: "Capstone project",
         metricLabel: "Universidad Católica Luis Amigó",
         lead: "An immersive platform to preserve, digitize and revive the historical memory of Urabá, where oral stories and records fade with time. It was my capstone project.",
         highlights: [
           "360° scene viewer (equirectangular images), web augmented reality and 3D models with Three.js and model-viewer.",
-          "Aruma, an AI historian avatar: Llama 3.3 70B through the Groq API, with the data of the historical moment being viewed injected into the server prompt (a mini-RAG) so it doesn't make things up, and an Azure neural voice.",
+          "Aruma, an AI historian avatar: GPT-OSS 120B through the Groq API, with the data of the historical moment being viewed injected into the server prompt (a mini-RAG) so it doesn't make things up, and an Azure neural voice.",
           "Audio files 75% lighter for phones (MP3 at 32 kbps), graceful degradation if the voice service fails and a limit of 3 requests per minute per IP.",
           "Community wall (stories, nested comments, likes, moderation reports) and an admin panel protected with JWT and an audit log.",
         ],

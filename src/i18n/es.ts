@@ -117,13 +117,13 @@ export const es = {
       origenes: {
         name: "Orígenes",
         summary:
-          "Plataforma para preservar la memoria histórica de Urabá: escenas 360°, realidad aumentada y Aruma, una avatar historiadora con IA (Llama 3.3 con contexto por escena y voz neuronal).",
+          "Plataforma para preservar la memoria histórica de Urabá: escenas 360°, realidad aumentada y Aruma, una avatar historiadora con IA (GPT-OSS 120B con contexto por escena y voz neuronal).",
         metricValue: "Proyecto de grado",
         metricLabel: "Universidad Católica Luis Amigó",
         lead: "Plataforma inmersiva para preservar, digitalizar y revivir la memoria histórica de Urabá, donde los relatos orales y los registros se pierden con el tiempo. Fue mi proyecto de grado.",
         highlights: [
           "Visor de escenas 360° (imágenes equirectangulares), realidad aumentada en la web y modelos 3D con Three.js y model-viewer.",
-          "Aruma, una avatar historiadora con IA: Llama 3.3 70B por la API de Groq, con los datos del momento histórico que se está viendo inyectados en el prompt del servidor (un mini-RAG) para que no invente, y voz neuronal de Azure.",
+          "Aruma, una avatar historiadora con IA: GPT-OSS 120B por la API de Groq, con los datos del momento histórico que se está viendo inyectados en el prompt del servidor (un mini-RAG) para que no invente, y voz neuronal de Azure.",
           "Audios un 75 % más livianos para el celular (MP3 a 32 kbps), degradación elegante si el servicio de voz falla y un límite de 3 peticiones por minuto por IP.",
           "Muro comunitario (relatos, comentarios anidados, me gusta, reportes para moderar) y panel de administración protegido con JWT y registro de auditoría.",
         ],

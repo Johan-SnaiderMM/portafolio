@@ -149,7 +149,10 @@ describe("proveedores y respaldo", () => {
     expect(url).toContain("api.groq.com");
     const sent = JSON.parse(init.body);
     expect(sent.messages[0]).toEqual({ role: "system", content: "sistema" });
-    expect(sent.max_tokens).toBeLessThanOrEqual(400);
+    // Modelo que razona: poco esfuerzo, sin devolver el razonamiento y con tope de salida
+    expect(sent.model).toBe("openai/gpt-oss-120b");
+    expect(sent).toMatchObject({ reasoning_effort: "low", include_reasoning: false });
+    expect(sent.max_completion_tokens).toBeLessThanOrEqual(1024);
   });
 
   it("pasa a Gemini si Groq da 429 y manda la conversación en su formato", async () => {

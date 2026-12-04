@@ -50,7 +50,7 @@ export const featuredProjects = [
   },
   {
     id: "origenes",
-    stack: ["React", "Express", "Three.js", "Llama 3.3"],
+    stack: ["React", "Express", "Three.js", "GPT-OSS 120B"],
     links: [
       { kind: "site", href: "https://www.aruma-origenes.com/login" },
       { kind: "code", href: "https://github.com/Johan-SnaiderMM/origenes" },
